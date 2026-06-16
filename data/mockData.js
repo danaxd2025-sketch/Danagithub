@@ -1,6 +1,6 @@
 // Mock Data - Replace with your real data later
 export const profileData = {
-  name: "John Doe",
+  name: "Kheang Ann",
   title: "Software Engineering Student",
   tagline: "Building the Future, One Line of Code at a Time",
   about: `I'm a passionate Software Engineering student with a deep love for creating innovative solutions. 
